@@ -1,0 +1,101 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --vortexia-bg: #0A0A0A;
+  --vortexia-bg-alt: #0f0f0f;
+  --vortexia-card: #141414;
+  --vortexia-border: #2a2a2a;
+  --vortexia-border-hover: #D4A574;
+  --vortexia-text: #EAE6D7;
+  --vortexia-text-gray: #f3f4f6;
+  --vortexia-text-muted: #9ca3af;
+  --vortexia-text-subtle: #6b7280;
+  --vortexia-accent: #D4A574;
+  --vortexia-accent-bright: #E8C547;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Source Sans Pro', sans-serif;
+  background-color: var(--vortexia-bg);
+  color: var(--vortexia-text);
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+.font-serif {
+  font-family: 'Playfair Display', serif;
+}
+
+.font-sans {
+  font-family: 'Source Sans Pro', sans-serif;
+}
+
+.vortexia-gradient {
+  background: linear-gradient(135deg, var(--vortexia-bg) 0%, var(--vortexia-bg-alt) 100%);
+}
+
+.text-spacing-luxury {
+  letter-spacing: 0.02em;
+}
+
+.line-height-reading {
+  line-height: 1.7;
+}
+
+.line-height-heading {
+  line-height: 1.2;
+}
+
+.backdrop-blur-lg {
+  backdrop-filter: blur(16px);
+}
+
+.card-hover {
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.card-hover:hover {
+  transform: translateY(-2px);
+  border-color: var(--vortexia-border-hover);
+  box-shadow: 0 10px 25px rgba(212, 165, 116, 0.15);
+}
+
+.cta-button {
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.cta-button:hover {
+  background-color: var(--vortexia-accent-bright);
+  color: #000;
+  transform: translateY(-1px);
+}
+
+.cta-button:hover .arrow-icon {
+  transform: translateX(1px);
+}
+
+.arrow-icon {
+  transition: transform 0.3s ease;
+}
+
+.avatar-border {
+  border: 3px solid var(--vortexia-accent);
+  box-shadow: 0 0 20px rgba(212, 165, 116, 0.3);
+}
+
+.logo-container {
+  display: none;
+}
